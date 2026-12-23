@@ -101,6 +101,9 @@ export function currentFleet() {
 }
 
 export function mockDir() {
+  if (process.env.NETLIFY || process.env.NODE_ENV === "production") {
+    return join("/tmp", ".mock");
+  }
   return join(
     process.cwd(),
     process.env.SUNSET_TEST === "1"
