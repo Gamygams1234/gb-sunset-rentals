@@ -1,0 +1,45 @@
+{
+  "dispatch": "Riverside, CA (mock depot)",
+  "deliveryMode": "mileage",
+  "flat": 10000,
+  "base": 0,
+  "perMile": 400,
+  "tripMultiplier": 1,
+  "maxMiles": 100,
+  "zones": [
+    { "prefix": "92000", "miles": 100, "fee": 32000 },
+    { "prefix": "92001", "miles": 101, "fee": 32400 },
+    { "prefix": "925", "miles": 12, "fee": 0 },
+    { "prefix": "923", "miles": 35, "fee": 6500 },
+    { "prefix": "92", "miles": 52, "fee": 13000 },
+    { "prefix": "90", "miles": 65, "fee": 18000 },
+    { "prefix": "91", "miles": 78, "fee": 23000 },
+    { "prefix": "93", "miles": 140, "fee": 0 }
+  ],
+  "tiers": [
+    { "through": 20, "fee": 0 },
+    { "through": 50, "fee": 10000 },
+    { "through": 120, "fee": 24000 }
+  ],
+  "additionalDayBps": 6000,
+  "weekendBps": 500,
+  "holidayBps": 1000,
+  "holidays": ["12-25", "01-01"],
+  "cleaning": 0,
+  "generator": 12500,
+  "attendant": 20000,
+  "taxBps": 0,
+  "promos": {
+    "SUNSET10": { "bps": 1000, "fixed": 0 },
+    "SAVE50": { "fixed": 5000, "bps": 0 }
+  },
+  "fullWithinDeadline": true,
+  "rules": {
+    "wedding": 1.1,
+    "long": 1.25,
+    "alcohol": 1.15,
+    "existing": 0.9,
+    "festival": 1.15,
+    "short": 0.95
+  }
+}

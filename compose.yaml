@@ -1,0 +1,11 @@
+services:
+  sunset:
+    build: .
+    ports:
+      - "127.0.0.1:3002:3000"
+    volumes:
+      - demo-data:/app/.mock
+    restart: unless-stopped
+volumes:
+  demo-data:
+

@@ -1,0 +1,147 @@
+.checkout h1 {
+  font-size: clamp(36px, 5vw, 66px);
+  margin: 20px 0 36px;
+}
+.paygrid,
+.paypair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+.paybox {
+  background: white;
+  border-radius: 18px;
+  border: 1px solid #95887755;
+  padding: clamp(18px, 3vw, 36px);
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+html[data-theme="dark"] .paybox {
+  background: #222;
+}
+.checkout .paybox h3 {
+  font-size: 26px;
+  margin: 14px 0;
+}
+.paybox label {
+  display: block;
+  margin: 14px 0;
+}
+.paybox input:not([type="hidden"], [type="checkbox"]),
+.paybox select,
+.paybox textarea {
+  display: block;
+  color: inherit;
+  font: 500 16px "Manrope Variable";
+  background-color: transparent;
+  border: 1px solid #918c85;
+  border-radius: 8px;
+  padding: 12px;
+  margin: 5px 0;
+  width: 100%;
+  min-width: 0;
+}
+.paybox input[type="hidden"] {
+  display: none;
+}
+.paybox input[type="checkbox"] {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  vertical-align: middle;
+  accent-color: var(--accent);
+}
+.paybox .btn {
+  width: 100%;
+  margin: 12px 0;
+}
+.checkout a:not(.btn),
+.checkout .secondary {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  cursor: pointer;
+  margin: 12px 0;
+  display: inline-block;
+}
+.checkout [role="alert"] {
+  font-weight: 700;
+  border-left: 4px solid #b13d09;
+  padding: 14px;
+  background: #ffe4cc;
+  color: #702c0d;
+  border-radius: 9px;
+}
+.receipt {
+  max-width: 750px;
+}
+.cost {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  margin: 13px 0;
+  font-variant-numeric: tabular-nums;
+}
+.cost.grand {
+  border-block: 1px solid #8886;
+  padding: 16px 0;
+  font-size: 19px;
+}
+.paybox small {
+  display: block;
+  margin: 18px 0;
+}
+@media (max-width: 900px) {
+  .paygrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .paygrid > aside {
+    order: -1;
+  }
+}
+@media (max-width: 560px) {
+  .paypair {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .checkout {
+    padding: 32px 0;
+  }
+  .cost {
+    font-size: 14px;
+  }
+}
+
+.checkout #city-warning {
+  padding: 14px;
+  border-left: 3px solid var(--accent);
+  background: #f9822921;
+  border-radius: 6px;
+}
+.checkout input[aria-invalid="true"] {
+  border-color: var(--accent);
+}
+
+.checkout #city-warning,
+.checkout #city-warning a {
+  color: inherit;
+}
+.checkout #delivery-feedback {
+  font-size: 14px;
+}
+.updatedPrice {
+  border-left: 3px solid var(--accent);
+  padding: 12px;
+  background: #33af7919;
+  font-weight: 750;
+}
+.checkout .btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+html[data-theme="dark"] .checkout [role="alert"] {
+  background: #492417;
+  color: #fff1e6;
+  border-left-color: #ff985b;
+}
